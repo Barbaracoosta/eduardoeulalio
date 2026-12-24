@@ -96,3 +96,8 @@
 @media (prefers-reduced-motion: reduce) {
   .text-link, .text-link span { transition: none; }
 }
+/* Fotografia original do advogado */
+.about-visual { display: flex; align-items: stretch; }
+.about-portrait { display: block; width: 100%; height: 488px; object-fit: cover; object-position: center 20%; }
+@media (max-width: 900px) { .about-portrait { height: 418px; } }
+@media (max-width: 760px) { .about-portrait { height: auto; max-height: 540px; object-fit: contain; } }
