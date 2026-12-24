@@ -4,6 +4,7 @@ export default function Hero() {
   return (
     <section className="hero-section" id="inicio">
       <div className="hero-overlay" />
+      <div className="hero-portrait-wrap"><img className="hero-portrait" src="/images/eduardo-em-pe.webp" alt="Eduardo Eulálio Rodrigues Júnior" /></div>
       <div className="container hero-content">
         <span className="hero-kicker">EDUARDO EULÁLIO ADVOCACIA</span>
         <h1>Atuação jurídica estratégica para <em>proteger seus direitos.</em></h1>
