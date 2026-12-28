@@ -8,7 +8,7 @@ export default function Hero() {
         <div className="hero-content">
           <span className="hero-kicker">EDUARDO EULÁLIO ADVOCACIA</span>
           <h1>Atuação jurídica estratégica para <em>proteger seus direitos.</em></h1>
-          <p>Orientação jurídica individualizada, atuação técnica e compromisso com a condução responsável de cada demanda.</p>
+          <p>Assessoria jurídica pautada na experiência, na estratégia e na atenção às particularidades de cada caso.</p>
           <div className="hero-actions">
             <a className="button" href="https://wa.me/5581995438654" target="_blank" rel="noreferrer">Falar com o escritório</a>
             <a className="button button--outline" href="#atuacao">Conheça nossa atuação</a>
