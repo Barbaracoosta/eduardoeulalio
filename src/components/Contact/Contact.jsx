@@ -16,7 +16,7 @@ export default function Contact() {
         <div className="contact-intro">
           <span className="section-kicker">Contato</span>
           <h2 className="section-title">Vamos conversar sobre sua necessidade jurídica?</h2>
-          <p>Entre em contato para apresentar sua situação e receber orientações sobre os próximos passos.</p>
+          <p>Apresente sua situação ao escritório e saiba como funciona a avaliação inicial do seu caso.</p>
           <a className="contact-phone" href="https://wa.me/5581995438654" target="_blank" rel="noreferrer">(81) 99543-8654 <span>↗</span></a>
           <a className="contact-email" href="mailto:eduardoeulalio.adv@gmail.com">eduardoeulalio.adv@gmail.com</a>
           <p className="contact-location">Atendimento em Paulista/PE e Região Metropolitana do Recife, com possibilidade de atendimento online em todo o Brasil.</p>
