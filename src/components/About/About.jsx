@@ -5,7 +5,7 @@ export default function About() {
     <section className="section about-section" id="sobre">
       <div className="container about-grid">
         <div className="about-visual">
-          <img className="about-portrait" src="/images/eduardo-sentado.webp" alt="Eduardo Eulálio Rodrigues Júnior, advogado" />
+          <img className="about-portrait" src="/images/eduardo-sentado.jpg" alt="Eduardo Eulálio Rodrigues Júnior, advogado" />
           <div className="oab-stamp">OAB/PE<br /><strong>50.346</strong></div>
         </div>
         <div className="about-text">
