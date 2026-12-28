@@ -3,7 +3,7 @@ import './HowItWorks.css'
 const steps = [
   ['01', 'Primeiro contato', 'Você apresenta brevemente sua necessidade pelo WhatsApp ou formulário.'],
   ['02', 'Análise inicial', 'O escritório verifica as informações e identifica quais documentos podem ser necessários.'],
-  ['03', 'Orientação jurídica', 'Após compreender o caso, são explicadas as possibilidades e os próximos passos pertinentes.'],
+  ['03', 'Orientação jurídica', 'Com as informações iniciais avaliadas, o cliente recebe esclarecimentos sobre as alternativas jurídicas e os encaminhamentos possíveis.'],
 ]
 
 export default function HowItWorks() {
