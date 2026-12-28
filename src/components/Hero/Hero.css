@@ -22,8 +22,8 @@
   content: '';
   position: absolute;
   top: 50%;
-  right: 7%;
-  width: clamp(390px, 42vw, 540px);
+  right: 4%;
+  width: clamp(440px, 46vw, 600px);
   aspect-ratio: 3 / 2;
   border: 1px solid rgba(230, 234, 240, 0.2);
   border-radius: 50%;
@@ -235,8 +235,8 @@
 .hero-portrait-wrap {
   position: absolute;
   top: 50%;
-  right: 7%;
-  width: clamp(390px, 42vw, 540px);
+  right: 4%;
+  width: clamp(440px, 46vw, 600px);
   aspect-ratio: 3 / 2;
   overflow: hidden;
   border-radius: 50%;
@@ -248,11 +248,11 @@
 
 .hero-portrait {
   position: absolute;
-  top: 5%;
-  left: 5%;
+  top: 2%;
+  left: 2%;
   display: block;
-  width: 90%;
-  height: 90%;
+  width: 96%;
+  height: 96%;
   object-fit: contain;
   object-position: center;
   border-radius: 50%;
@@ -270,7 +270,7 @@
     top: 20px;
     right: auto;
     left: 50%;
-    width: min(94vw, 410px);
+    width: min(96vw, 430px);
     aspect-ratio: 3 / 2;
     border-radius: 50%;
     transform: translateX(-50%);
@@ -281,17 +281,17 @@
     top: 20px;
     right: auto;
     left: 50%;
-    width: min(90vw, 390px);
+    width: min(94vw, 420px);
     aspect-ratio: 3 / 2;
     border-radius: 50%;
     transform: translateX(-50%);
   }
 
   .hero-portrait {
-    top: 5%;
-    left: 5%;
-    width: 90%;
-    height: 90%;
+    top: 2%;
+    left: 2%;
+    width: 96%;
+    height: 96%;
     object-fit: contain;
     object-position: center;
     background: #101a2b;
