@@ -13,7 +13,7 @@ export default function About() {
           <h2 className="section-title">Uma advocacia próxima, técnica e comprometida.</h2>
           <p>Eduardo Eulálio Rodrigues Júnior, advogado inscrito na OAB/PE sob o nº 50.346, atua na orientação, consultoria e representação jurídica de pessoas físicas e jurídicas, desenvolvendo uma advocacia pautada pela análise individualizada, responsabilidade profissional e clareza na comunicação.</p>
           <p>Com atuação judicial e extrajudicial, o escritório atende em Paulista/PE, na Região Metropolitana do Recife e clientes de todo o Brasil, inclusive de forma online, conforme a natureza da demanda.</p>
-          <p>O trabalho busca compreender as particularidades de cada caso e construir estratégias jurídicas fundamentadas, mantendo o cliente informado durante as diferentes etapas do atendimento.</p>
+          <p>A atuação é orientada pela compreensão das necessidades de cada cliente, com comunicação transparente e acompanhamento ao longo das etapas do trabalho.</p>
           <a className="text-link" href="#contato">Conheça as possibilidades de atendimento <span>→</span></a>
         </div>
       </div>
