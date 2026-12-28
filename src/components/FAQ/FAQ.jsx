@@ -4,7 +4,7 @@ const questions = [
   ['É possível receber atendimento online?', 'Sim. O atendimento online pode ser realizado para clientes de todo o Brasil, observadas as características de cada demanda e as regras aplicáveis ao exercício da advocacia.'],
   ['Quais documentos preciso apresentar?', 'Os documentos necessários variam conforme o assunto. No primeiro contato, o escritório poderá orientar sobre as informações e os documentos pertinentes à análise inicial.'],
   ['O contato pelo WhatsApp garante a contratação?', 'Não. O primeiro contato serve para apresentar a necessidade e receber orientações iniciais. A contratação e a definição da estratégia dependem de análise individualizada.'],
-  ['Como funciona o primeiro atendimento?', 'No primeiro contato, você poderá apresentar brevemente sua necessidade. A partir dessas informações, o escritório poderá orientar sobre os próximos passos e indicar quais documentos são pertinentes para uma análise inicial.'],
+  ['O escritório atende casos em andamento?', 'Sim. A possibilidade de atuação em um caso já iniciado depende da análise do processo, da fase em que se encontra e das condições jurídicas aplicáveis.'],
   ['O escritório atende pessoas físicas e empresas?', 'Sim. O escritório atua na orientação, consultoria e representação jurídica de pessoas físicas e jurídicas, conforme a área e as características de cada demanda.'],
 ]
 
