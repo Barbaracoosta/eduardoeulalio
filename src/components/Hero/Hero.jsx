@@ -23,7 +23,6 @@ export default function Hero() {
               alt="Eduardo Eulálio Rodrigues Júnior e Fernanda, equipe do escritório"
             />
           </div>
-          <div className="hero-visual-caption">ATENDIMENTO INDIVIDUALIZADO. CONDUÇÃO RESPONSÁVEL.</div>
         </div>
       </div>
       <div className="hero-number">OAB/PE 50.346</div>
