@@ -86,7 +86,7 @@
   align-items: center;
   justify-content: center;
   min-width: 205px;
-  min-height: 62px;
+  min-height: 56px;
   padding: 0 22px;
   border: 1px solid #fff;
   background: #fff;
@@ -198,7 +198,7 @@
 
   .hero-actions .button {
     min-width: 180px;
-    min-height: 54px;
+    min-height: 50px;
     padding: 0 17px;
     font-size: 10px;
   }
@@ -269,7 +269,7 @@
 
   .hero-actions .button {
     width: 100%;
-    min-height: 50px;
+    min-height: 46px;
   }
 
   .hero-number {
