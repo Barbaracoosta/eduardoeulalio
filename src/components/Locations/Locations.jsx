@@ -27,8 +27,7 @@ function Locations() {
           <span className="section-kicker">ONDE ESTAMOS</span>
           <h2 className="section-title">Duas unidades. O mesmo compromisso.</h2>
           <p className="section-copy">
-            Estamos em Paulista/PE, com espaços preparados para receber você
-            com atenção, discrição e acolhimento.
+            Conheça nossos endereços em Paulista/PE e escolha a unidade mais conveniente para seu atendimento.
           </p>
         </div>
 
