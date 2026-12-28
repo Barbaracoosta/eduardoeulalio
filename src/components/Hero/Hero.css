@@ -235,8 +235,8 @@
 .hero-portrait-wrap {
   position: absolute;
   top: 50%;
-  right: calc(7% + (clamp(300px, 38vw, 510px) - clamp(280px, 35vw, 470px)) / 2);
-  width: clamp(280px, 35vw, 470px);
+  right: 7%;
+  width: clamp(300px, 38vw, 510px);
   aspect-ratio: 1;
   overflow: hidden;
   border-radius: 50%;
@@ -256,15 +256,15 @@
 @media (max-width: 900px) {
   .hero-portrait-wrap {
     top: 50%;
-    right: calc(-12% + (clamp(300px, 38vw, 510px) - clamp(280px, 35vw, 470px)) / 2);
+    right: -12%;
   }
 }
 
 @media (max-width: 700px) {
   .hero-portrait-wrap {
     top: 17%;
-    right: calc(-190px + 15px);
-    width: 270px;
+    right: -190px;
+    width: 300px;
     transform: none;
   }
 }
