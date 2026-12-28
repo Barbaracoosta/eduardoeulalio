@@ -261,11 +261,25 @@
 }
 
 @media (max-width: 700px) {
+  /* No celular, a foto fica centralizada acima do texto para mostrar a equipe inteira. */
+  .hero-section::after {
+    top: 20px;
+    right: auto;
+    left: 50%;
+    width: 280px;
+    transform: translateX(-50%);
+    opacity: 0.45;
+  }
+
   .hero-portrait-wrap {
-    top: auto;
-    right: 16px;
-    bottom: 48px;
-    width: min(48vw, 190px);
-    transform: none;
+    top: 20px;
+    right: auto;
+    left: 50%;
+    width: 260px;
+    transform: translateX(-50%);
+  }
+
+  .hero-content {
+    padding-top: 310px;
   }
 }
