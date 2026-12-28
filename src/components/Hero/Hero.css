@@ -261,12 +261,13 @@
 }
 
 @media (max-width: 700px) {
-  /* No celular, a foto fica centralizada acima do texto para mostrar a equipe inteira. */
+  /* No celular, a moldura quadrada evita o corte da parte superior da foto. */
   .hero-section::after {
     top: 20px;
     right: auto;
     left: 50%;
     width: 280px;
+    border-radius: 12px;
     transform: translateX(-50%);
     opacity: 0.45;
   }
@@ -276,7 +277,14 @@
     right: auto;
     left: 50%;
     width: 260px;
+    border-radius: 12px;
     transform: translateX(-50%);
+  }
+
+  .hero-portrait {
+    object-fit: contain;
+    object-position: center;
+    background: #101a2b;
   }
 
   .hero-content {
