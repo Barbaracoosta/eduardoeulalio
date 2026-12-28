@@ -25,12 +25,11 @@
   right: 4%;
   width: clamp(440px, 46vw, 600px);
   aspect-ratio: 3 / 2;
-  border: 1px solid rgba(225, 232, 241, 0.32);
+  border: 1px solid rgba(230, 234, 240, 0.2);
   border-radius: 50%;
   box-shadow:
-    0 0 0 7px rgba(225, 232, 241, 0.035),
-    0 0 0 8px rgba(225, 232, 241, 0.13),
-    0 0 0 15px rgba(225, 232, 241, 0.025);
+    0 0 0 10px rgba(230, 234, 240, 0.045),
+    0 0 0 20px rgba(230, 234, 240, 0.025);
   transform: translateY(-50%);
   pointer-events: none;
 }
@@ -240,7 +239,6 @@
   width: clamp(440px, 46vw, 600px);
   aspect-ratio: 3 / 2;
   overflow: hidden;
-  border: 1px solid rgba(225, 232, 241, 0.2);
   border-radius: 50%;
   z-index: 0;
   transform: translateY(-50%);
