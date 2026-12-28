@@ -250,8 +250,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  /* Desloca a área visível para a esquerda para preservar a cabeça de Eduardo. */
-  object-position: 0% 25%;
+  object-position: center 40%;
 }
 
 @media (max-width: 900px) {
@@ -283,8 +282,7 @@
 
   .hero-portrait {
     object-fit: cover;
-    /* Mesmo enquadramento horizontal no mobile: mostra melhor o lado esquerdo da foto. */
-    object-position: 0% 25%;
+    object-position: center 25%;
     background: transparent;
   }
 
