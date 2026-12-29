@@ -74,7 +74,7 @@
   .contact-grid { grid-template-columns: 1fr; gap: 22px; }
   .contact-heading { margin-bottom: 24px; }
   .contact-channels { display: grid; grid-template-columns: 1fr; gap: 12px; }
-  .contact-profile { max-width: 280px; justify-self: start; }
+  .contact-profile { max-width: 280px; justify-self: center; }
   .contact-profile img { max-height: none; }
   .contact-form { padding: 20px; }
 }
