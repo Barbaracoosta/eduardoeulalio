@@ -97,13 +97,13 @@ a {
   color: var(--navy);
 }
 
-/* Entrada suave das seções durante a rolagem */
+/* Entrada sutil das seções durante a rolagem */
 .reveal-on-scroll > section:not(:first-child) {
   opacity: 0;
-  transform: translateY(14px);
+  transform: translateY(8px);
   transition:
-    opacity 560ms ease,
-    transform 560ms cubic-bezier(0.2, 0.65, 0.3, 1);
+    opacity 800ms ease,
+    transform 800ms cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
 .reveal-on-scroll > section:not(:first-child).is-visible {
