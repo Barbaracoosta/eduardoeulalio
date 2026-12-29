@@ -12,7 +12,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 88px;
+  scroll-padding-top: 82px;
 }
 
 body {
@@ -38,7 +38,7 @@ a {
 }
 
 .section {
-  padding: 104px 0;
+  padding: 88px 0;
 }
 
 .section-kicker {
@@ -97,10 +97,10 @@ a {
   color: var(--navy);
 }
 
-/* Ajusta a posição das âncoras à altura real do menu fixo */
+/* Alinha as âncoras à altura real do cabeçalho em cada breakpoint */
 @media (max-width: 1050px) {
   html {
-    scroll-padding-top: 78px;
+    scroll-padding-top: 74px;
   }
 }
 
@@ -125,6 +125,6 @@ a {
 
 @media (max-width: 480px) {
   html {
-    scroll-padding-top: 72px;
+    scroll-padding-top: 70px;
   }
 }
