@@ -24,7 +24,6 @@ export default function Contact() {
             <div className="contact-channels" aria-label="Canais de contato">
               <a href="tel:+5581995438654"><span className="contact-channel-icon" aria-hidden="true">☎</span><span><small>Telefone</small><strong>(81) 99543-8654</strong></span></a>
               <a href="mailto:eduardoeulalio.adv@gmail.com"><span className="contact-channel-icon" aria-hidden="true">✉</span><span><small>E-mail</small><strong>eduardoeulalio.adv@gmail.com</strong></span></a>
-              <a href="https://wa.me/5581995438654" target="_blank" rel="noreferrer"><span className="contact-channel-icon" aria-hidden="true">↗</span><span><small>WhatsApp</small><strong>Enviar mensagem</strong></span></a>
             </div>
 
             <form className="contact-form" onSubmit={handleSubmit}>
