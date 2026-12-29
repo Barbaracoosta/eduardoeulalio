@@ -25,7 +25,6 @@ export default function Hero() {
           </div>
         </div>
       </div>
-      <div className="hero-number">OAB/PE 50.346</div>
     </section>
   )
 }
